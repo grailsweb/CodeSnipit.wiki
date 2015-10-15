@@ -1,3 +1,5 @@
+
+***
 Welcome to the Grails Web 
 
 Code to update IORedirect
@@ -11,3 +13,12 @@ AdminConfig.modify(o, [errFile,outFile])
 AdminConfig.save()
 print AdminConfig.showAttribute(o,'stdoutFilename')
 `
+
+***
+
+
+```ruby  
+require 'redcarpet'  
+markdown = Redcarpet.new("Hello World!")  
+puts markdown.to_html  
+```
